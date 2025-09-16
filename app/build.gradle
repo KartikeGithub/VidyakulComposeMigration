@@ -54,6 +54,8 @@ dependencies {
     implementation libs.material
     implementation libs.androidx.activity.v193
     implementation libs.androidx.constraintlayout
+    implementation libs.androidx.media3.exoplayer
+    implementation libs.androidx.media3.ui
     testImplementation libs.junit
     androidTestImplementation libs.androidx.junit
     androidTestImplementation libs.androidx.espresso.core
@@ -64,7 +66,7 @@ dependencies {
 
     implementation "androidx.core:core-ktx:1.12.0"
 
-    implementation platform("androidx.compose:compose-bom:2024.10.01")
+    implementation platform("androidx.compose:compose-bom:2025.09.00")
 
     // Core Compose UI
     implementation "androidx.compose.ui:ui:1.7.0"
@@ -93,5 +95,9 @@ dependencies {
 
     // Optional: Navigation
     implementation "androidx.navigation:navigation-compose:2.8.0"
+
+    implementation "io.coil-kt:coil-compose:2.6.0"
+    implementation "androidx.hilt:hilt-navigation-compose:1.1.0"
+    kapt "androidx.hilt:hilt-compiler:1.2.0"
 
 }
